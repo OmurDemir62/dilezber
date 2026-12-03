@@ -1,0 +1,1706 @@
+{
+  "learningLanguage": "Arapça",
+  "nativeLanguage": "Türkçe",
+  "sets": [
+    {
+      "name": "Sayılar",
+      "words": [
+        {
+          "learningWord": "صفر",
+          "nativeWord": "Sıfır",
+          "meanings": {
+            "en": "Zero",
+            "de": "Null",
+            "fr": "Zéro",
+            "ru": "Ноль"
+          }
+        },
+        {
+          "learningWord": "واحد",
+          "nativeWord": "Bir",
+          "meanings": {
+            "en": "One",
+            "de": "Eins",
+            "fr": "Un",
+            "ru": "Один"
+          }
+        },
+        {
+          "learningWord": "اثنان",
+          "nativeWord": "İki",
+          "meanings": {
+            "en": "Two",
+            "de": "Zwei",
+            "fr": "Deux",
+            "ru": "Два"
+          }
+        },
+        {
+          "learningWord": "ثلاثة",
+          "nativeWord": "Üç",
+          "meanings": {
+            "en": "Three",
+            "de": "Drei",
+            "fr": "Trois",
+            "ru": "Три"
+          }
+        },
+        {
+          "learningWord": "أربعة",
+          "nativeWord": "Dört",
+          "meanings": {
+            "en": "Four",
+            "de": "Vier",
+            "fr": "Quatre",
+            "ru": "Четыре"
+          }
+        },
+        {
+          "learningWord": "خمسة",
+          "nativeWord": "Beş",
+          "meanings": {
+            "en": "Five",
+            "de": "Fünf",
+            "fr": "Cinq",
+            "ru": "Пять"
+          }
+        },
+        {
+          "learningWord": "ستة",
+          "nativeWord": "Altı",
+          "meanings": {
+            "en": "Six",
+            "de": "Sechs",
+            "fr": "Six",
+            "ru": "Шесть"
+          }
+        },
+        {
+          "learningWord": "سبعة",
+          "nativeWord": "Yedi",
+          "meanings": {
+            "en": "Seven",
+            "de": "Sieben",
+            "fr": "Sept",
+            "ru": "Семь"
+          }
+        },
+        {
+          "learningWord": "ثمانية",
+          "nativeWord": "Sekiz",
+          "meanings": {
+            "en": "Eight",
+            "de": "Acht",
+            "fr": "Huit",
+            "ru": "Восемь"
+          }
+        },
+        {
+          "learningWord": "تسعة",
+          "nativeWord": "Dokuz",
+          "meanings": {
+            "en": "Nine",
+            "de": "Neun",
+            "fr": "Neuf",
+            "ru": "Девять"
+          }
+        },
+        {
+          "learningWord": "عشرة",
+          "nativeWord": "On",
+          "meanings": {
+            "en": "Ten",
+            "de": "Zehn",
+            "fr": "Dix",
+            "ru": "Десять"
+          }
+        },
+        {
+          "learningWord": "أحد عشر",
+          "nativeWord": "On Bir",
+          "meanings": {
+            "en": "Eleven",
+            "de": "Elf",
+            "fr": "Onze",
+            "ru": "Одиннадцать"
+          }
+        },
+        {
+          "learningWord": "اثنا عشر",
+          "nativeWord": "On İki",
+          "meanings": {
+            "en": "Twelve",
+            "de": "Zwölf",
+            "fr": "Douze",
+            "ru": "Двенадцать"
+          }
+        },
+        {
+          "learningWord": "ثلاثة عشر",
+          "nativeWord": "On Üç",
+          "meanings": {
+            "en": "Thirteen",
+            "de": "Dreizehn",
+            "fr": "Treize",
+            "ru": "Тринадцать"
+          }
+        },
+        {
+          "learningWord": "أربعة عشر",
+          "nativeWord": "On Dört",
+          "meanings": {
+            "en": "Fourteen",
+            "de": "Vierzehn",
+            "fr": "Quatorze",
+            "ru": "Четырнадцать"
+          }
+        },
+        {
+          "learningWord": "خمسة عشر",
+          "nativeWord": "On Beş",
+          "meanings": {
+            "en": "Fifteen",
+            "de": "Fünfzehn",
+            "fr": "Quinze",
+            "ru": "Пятнадцать"
+          }
+        },
+        {
+          "learningWord": "ستة عشر",
+          "nativeWord": "On Altı",
+          "meanings": {
+            "en": "Sixteen",
+            "de": "Sechzehn",
+            "fr": "Seize",
+            "ru": "Шестнадцать"
+          }
+        },
+        {
+          "learningWord": "سبعة عشر",
+          "nativeWord": "On Yedi",
+          "meanings": {
+            "en": "Seventeen",
+            "de": "Siebzehn",
+            "fr": "Dix-sept",
+            "ru": "Семнадцать"
+          }
+        },
+        {
+          "learningWord": "ثمانية عشر",
+          "nativeWord": "On Sekiz",
+          "meanings": {
+            "en": "Eighteen",
+            "de": "Achtzehn",
+            "fr": "Dix-huit",
+            "ru": "Восемнадцать"
+          }
+        },
+        {
+          "learningWord": "تسعة عشر",
+          "nativeWord": "On Dokuz",
+          "meanings": {
+            "en": "Nineteen",
+            "de": "Neunzehn",
+            "fr": "Dix-neuf",
+            "ru": "Девятнадцать"
+          }
+        },
+        {
+          "learningWord": "عشرون",
+          "nativeWord": "Yirmi",
+          "meanings": {
+            "en": "Twenty",
+            "de": "Zwanzig",
+            "fr": "Vingt",
+            "ru": "Двадцать"
+          }
+        },
+        {
+          "learningWord": "ثلاثون",
+          "nativeWord": "Otuz",
+          "meanings": {
+            "en": "Thirty",
+            "de": "Dreißig",
+            "fr": "Trente",
+            "ru": "Тридцать"
+          }
+        },
+        {
+          "learningWord": "أربعون",
+          "nativeWord": "Kırk",
+          "meanings": {
+            "en": "Forty",
+            "de": "Vierzig",
+            "fr": "Quarante",
+            "ru": "Сорок"
+          }
+        },
+        {
+          "learningWord": "خمسون",
+          "nativeWord": "Elli",
+          "meanings": {
+            "en": "Fifty",
+            "de": "Fünfzig",
+            "fr": "Cinquante",
+            "ru": "Пятьдесят"
+          }
+        },
+        {
+          "learningWord": "ستون",
+          "nativeWord": "Altmış",
+          "meanings": {
+            "en": "Sixty",
+            "de": "Sechzig",
+            "fr": "Soixante",
+            "ru": "Шестьдесят"
+          }
+        },
+        {
+          "learningWord": "سبعون",
+          "nativeWord": "Yetmiş",
+          "meanings": {
+            "en": "Seventy",
+            "de": "Siebzig",
+            "fr": "Soixante-dix",
+            "ru": "Семьдесят"
+          }
+        },
+        {
+          "learningWord": "ثمانون",
+          "nativeWord": "Seksen",
+          "meanings": {
+            "en": "Eighty",
+            "de": "Achtzig",
+            "fr": "Quatre-vingts",
+            "ru": "Восемьдесят"
+          }
+        },
+        {
+          "learningWord": "تسعون",
+          "nativeWord": "Doksan",
+          "meanings": {
+            "en": "Ninety",
+            "de": "Neunzig",
+            "fr": "Quatre-vingt-dix",
+            "ru": "Девяносто"
+          }
+        },
+        {
+          "learningWord": "مئة",
+          "nativeWord": "Yüz",
+          "meanings": {
+            "en": "One Hundred",
+            "de": "Hundert",
+            "fr": "Cent",
+            "ru": "Сто"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Renkler",
+      "words": [
+        {
+          "learningWord": "أحمر",
+          "nativeWord": "Kırmızı",
+          "meanings": {
+            "en": "Red",
+            "de": "Rot",
+            "fr": "Rouge",
+            "ru": "Красный"
+          }
+        },
+        {
+          "learningWord": "أزرق",
+          "nativeWord": "Mavi",
+          "meanings": {
+            "en": "Blue",
+            "de": "Blau",
+            "fr": "Bleu",
+            "ru": "Синий"
+          }
+        },
+        {
+          "learningWord": "أخضر",
+          "nativeWord": "Yeşil",
+          "meanings": {
+            "en": "Green",
+            "de": "Grün",
+            "fr": "Vert",
+            "ru": "Зелёный"
+          }
+        },
+        {
+          "learningWord": "أصفر",
+          "nativeWord": "Sarı",
+          "meanings": {
+            "en": "Yellow",
+            "de": "Gelb",
+            "fr": "Jaune",
+            "ru": "Жёлтый"
+          }
+        },
+        {
+          "learningWord": "برتقالي",
+          "nativeWord": "Turuncu",
+          "meanings": {
+            "en": "Orange",
+            "de": "Orange",
+            "fr": "Orange",
+            "ru": "Оранжевый"
+          }
+        },
+        {
+          "learningWord": "بنفسجي",
+          "nativeWord": "Mor",
+          "meanings": {
+            "en": "Purple",
+            "de": "Lila",
+            "fr": "Violet",
+            "ru": "Фиолетовый"
+          }
+        },
+        {
+          "learningWord": "وردي",
+          "nativeWord": "Pembe",
+          "meanings": {
+            "en": "Pink",
+            "de": "Rosa",
+            "fr": "Rose",
+            "ru": "Розовый"
+          }
+        },
+        {
+          "learningWord": "أسود",
+          "nativeWord": "Siyah",
+          "meanings": {
+            "en": "Black",
+            "de": "Schwarz",
+            "fr": "Noir",
+            "ru": "Чёрный"
+          }
+        },
+        {
+          "learningWord": "أبيض",
+          "nativeWord": "Beyaz",
+          "meanings": {
+            "en": "White",
+            "de": "Weiß",
+            "fr": "Blanc",
+            "ru": "Белый"
+          }
+        },
+        {
+          "learningWord": "رمادي",
+          "nativeWord": "Gri",
+          "meanings": {
+            "en": "Gray",
+            "de": "Grau",
+            "fr": "Gris",
+            "ru": "Серый"
+          }
+        },
+        {
+          "learningWord": "بني",
+          "nativeWord": "Kahverengi",
+          "meanings": {
+            "en": "Brown",
+            "de": "Braun",
+            "fr": "Marron",
+            "ru": "Коричневый"
+          }
+        },
+        {
+          "learningWord": "ذهبي",
+          "nativeWord": "Altın Rengi",
+          "meanings": {
+            "en": "Gold",
+            "de": "Gold",
+            "fr": "Doré",
+            "ru": "Золотой"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Aile",
+      "words": [
+        {
+          "learningWord": "أم",
+          "nativeWord": "Anne",
+          "meanings": {
+            "en": "Mother",
+            "de": "Mutter",
+            "fr": "Mère",
+            "ru": "Мать"
+          }
+        },
+        {
+          "learningWord": "أب",
+          "nativeWord": "Baba",
+          "meanings": {
+            "en": "Father",
+            "de": "Vater",
+            "fr": "Père",
+            "ru": "Отец"
+          }
+        },
+        {
+          "learningWord": "أخت",
+          "nativeWord": "Kız Kardeş",
+          "meanings": {
+            "en": "Sister",
+            "de": "Schwester",
+            "fr": "Sœur",
+            "ru": "Сестра"
+          }
+        },
+        {
+          "learningWord": "أخ",
+          "nativeWord": "Erkek Kardeş",
+          "meanings": {
+            "en": "Brother",
+            "de": "Bruder",
+            "fr": "Frère",
+            "ru": "Брат"
+          }
+        },
+        {
+          "learningWord": "ابن",
+          "nativeWord": "Oğul",
+          "meanings": {
+            "en": "Son",
+            "de": "Sohn",
+            "fr": "Fils",
+            "ru": "Сын"
+          }
+        },
+        {
+          "learningWord": "ابنة",
+          "nativeWord": "Kız (evlat)",
+          "meanings": {
+            "en": "Daughter",
+            "de": "Tochter",
+            "fr": "Fille",
+            "ru": "Дочь"
+          }
+        },
+        {
+          "learningWord": "جدة",
+          "nativeWord": "Büyükanne",
+          "meanings": {
+            "en": "Grandmother",
+            "de": "Großmutter",
+            "fr": "Grand-mère",
+            "ru": "Бабушка"
+          }
+        },
+        {
+          "learningWord": "جد",
+          "nativeWord": "Büyükbaba",
+          "meanings": {
+            "en": "Grandfather",
+            "de": "Großvater",
+            "fr": "Grand-père",
+            "ru": "Дедушка"
+          }
+        },
+        {
+          "learningWord": "عم",
+          "nativeWord": "Amca",
+          "meanings": {
+            "en": "Uncle",
+            "de": "Onkel",
+            "fr": "Oncle",
+            "ru": "Дядя"
+          }
+        },
+        {
+          "learningWord": "عمة",
+          "nativeWord": "Teyze",
+          "meanings": {
+            "en": "Aunt",
+            "de": "Tante",
+            "fr": "Tante",
+            "ru": "Тётя"
+          }
+        },
+        {
+          "learningWord": "ابن العم",
+          "nativeWord": "Kuzen",
+          "meanings": {
+            "en": "Cousin",
+            "de": "Cousin",
+            "fr": "Cousin",
+            "ru": "Двоюродный брат"
+          }
+        },
+        {
+          "learningWord": "زوج",
+          "nativeWord": "Eş",
+          "meanings": {
+            "en": "Spouse",
+            "de": "Ehepartner",
+            "fr": "Conjoint",
+            "ru": "Супруг"
+          }
+        },
+        {
+          "learningWord": "زوجة",
+          "nativeWord": "Karı",
+          "meanings": {
+            "en": "Wife",
+            "de": "Ehefrau",
+            "fr": "Épouse",
+            "ru": "Жена"
+          }
+        },
+        {
+          "learningWord": "عائلة",
+          "nativeWord": "Aile",
+          "meanings": {
+            "en": "Family",
+            "de": "Familie",
+            "fr": "Famille",
+            "ru": "Семья"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Zaman ve Takvim",
+      "words": [
+        {
+          "learningWord": "الإثنين",
+          "nativeWord": "Pazartesi",
+          "meanings": {
+            "en": "Monday",
+            "de": "Montag",
+            "fr": "Lundi",
+            "ru": "Понедельник"
+          }
+        },
+        {
+          "learningWord": "الثلاثاء",
+          "nativeWord": "Salı",
+          "meanings": {
+            "en": "Tuesday",
+            "de": "Dienstag",
+            "fr": "Mardi",
+            "ru": "Вторник"
+          }
+        },
+        {
+          "learningWord": "الأربعاء",
+          "nativeWord": "Çarşamba",
+          "meanings": {
+            "en": "Wednesday",
+            "de": "Mittwoch",
+            "fr": "Mercredi",
+            "ru": "Среда"
+          }
+        },
+        {
+          "learningWord": "الخميس",
+          "nativeWord": "Perşembe",
+          "meanings": {
+            "en": "Thursday",
+            "de": "Donnerstag",
+            "fr": "Jeudi",
+            "ru": "Четверг"
+          }
+        },
+        {
+          "learningWord": "الجمعة",
+          "nativeWord": "Cuma",
+          "meanings": {
+            "en": "Friday",
+            "de": "Freitag",
+            "fr": "Vendredi",
+            "ru": "Пятница"
+          }
+        },
+        {
+          "learningWord": "السبت",
+          "nativeWord": "Cumartesi",
+          "meanings": {
+            "en": "Saturday",
+            "de": "Samstag",
+            "fr": "Samedi",
+            "ru": "Суббота"
+          }
+        },
+        {
+          "learningWord": "الأحد",
+          "nativeWord": "Pazar",
+          "meanings": {
+            "en": "Sunday",
+            "de": "Sonntag",
+            "fr": "Dimanche",
+            "ru": "Воскресенье"
+          }
+        },
+        {
+          "learningWord": "اليوم",
+          "nativeWord": "Bugün",
+          "meanings": {
+            "en": "Today",
+            "de": "Heute",
+            "fr": "Aujourd'hui",
+            "ru": "Сегодня"
+          }
+        },
+        {
+          "learningWord": "غدا",
+          "nativeWord": "Yarın",
+          "meanings": {
+            "en": "Tomorrow",
+            "de": "Morgen",
+            "fr": "Demain",
+            "ru": "Завтра"
+          }
+        },
+        {
+          "learningWord": "أمس",
+          "nativeWord": "Dün",
+          "meanings": {
+            "en": "Yesterday",
+            "de": "Gestern",
+            "fr": "Hier",
+            "ru": "Вчера"
+          }
+        },
+        {
+          "learningWord": "صباح",
+          "nativeWord": "Sabah",
+          "meanings": {
+            "en": "Morning",
+            "de": "Morgen",
+            "fr": "Matin",
+            "ru": "Утро"
+          }
+        },
+        {
+          "learningWord": "ظهر",
+          "nativeWord": "Öğlen",
+          "meanings": {
+            "en": "Noon",
+            "de": "Mittag",
+            "fr": "Midi",
+            "ru": "Полдень"
+          }
+        },
+        {
+          "learningWord": "مساء",
+          "nativeWord": "Akşam",
+          "meanings": {
+            "en": "Evening",
+            "de": "Abend",
+            "fr": "Soir",
+            "ru": "Вечер"
+          }
+        },
+        {
+          "learningWord": "ليل",
+          "nativeWord": "Gece",
+          "meanings": {
+            "en": "Night",
+            "de": "Nacht",
+            "fr": "Nuit",
+            "ru": "Ночь"
+          }
+        },
+        {
+          "learningWord": "أسبوع",
+          "nativeWord": "Hafta",
+          "meanings": {
+            "en": "Week",
+            "de": "Woche",
+            "fr": "Semaine",
+            "ru": "Неделя"
+          }
+        },
+        {
+          "learningWord": "شهر",
+          "nativeWord": "Ay",
+          "meanings": {
+            "en": "Month",
+            "de": "Monat",
+            "fr": "Mois",
+            "ru": "Месяц"
+          }
+        },
+        {
+          "learningWord": "سنة",
+          "nativeWord": "Yıl",
+          "meanings": {
+            "en": "Year",
+            "de": "Jahr",
+            "fr": "Année",
+            "ru": "Год"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Yiyecek ve İçecek",
+      "words": [
+        {
+          "learningWord": "خبز",
+          "nativeWord": "Ekmek",
+          "meanings": {
+            "en": "Bread",
+            "de": "Brot",
+            "fr": "Pain",
+            "ru": "Хлеб"
+          }
+        },
+        {
+          "learningWord": "ماء",
+          "nativeWord": "Su",
+          "meanings": {
+            "en": "Water",
+            "de": "Wasser",
+            "fr": "Eau",
+            "ru": "Вода"
+          }
+        },
+        {
+          "learningWord": "حليب",
+          "nativeWord": "Süt",
+          "meanings": {
+            "en": "Milk",
+            "de": "Milch",
+            "fr": "Lait",
+            "ru": "Молоко"
+          }
+        },
+        {
+          "learningWord": "جبن",
+          "nativeWord": "Peynir",
+          "meanings": {
+            "en": "Cheese",
+            "de": "Käse",
+            "fr": "Fromage",
+            "ru": "Сыр"
+          }
+        },
+        {
+          "learningWord": "بيضة",
+          "nativeWord": "Yumurta",
+          "meanings": {
+            "en": "Egg",
+            "de": "Ei",
+            "fr": "Œuf",
+            "ru": "Яйцо"
+          }
+        },
+        {
+          "learningWord": "لحم",
+          "nativeWord": "Et",
+          "meanings": {
+            "en": "Meat",
+            "de": "Fleisch",
+            "fr": "Viande",
+            "ru": "Мясо"
+          }
+        },
+        {
+          "learningWord": "سمك",
+          "nativeWord": "Balık",
+          "meanings": {
+            "en": "Fish",
+            "de": "Fisch",
+            "fr": "Poisson",
+            "ru": "Рыба"
+          }
+        },
+        {
+          "learningWord": "دجاج",
+          "nativeWord": "Tavuk",
+          "meanings": {
+            "en": "Chicken",
+            "de": "Hühnchen",
+            "fr": "Poulet",
+            "ru": "Курица"
+          }
+        },
+        {
+          "learningWord": "أرز",
+          "nativeWord": "Pirinç",
+          "meanings": {
+            "en": "Rice",
+            "de": "Reis",
+            "fr": "Riz",
+            "ru": "Рис"
+          }
+        },
+        {
+          "learningWord": "تفاحة",
+          "nativeWord": "Elma",
+          "meanings": {
+            "en": "Apple",
+            "de": "Apfel",
+            "fr": "Pomme",
+            "ru": "Яблоко"
+          }
+        },
+        {
+          "learningWord": "موز",
+          "nativeWord": "Muz",
+          "meanings": {
+            "en": "Banana",
+            "de": "Banane",
+            "fr": "Banane",
+            "ru": "Банан"
+          }
+        },
+        {
+          "learningWord": "برتقالة",
+          "nativeWord": "Portakal",
+          "meanings": {
+            "en": "Orange",
+            "de": "Orange",
+            "fr": "Orange",
+            "ru": "Апельсин"
+          }
+        },
+        {
+          "learningWord": "طماطم",
+          "nativeWord": "Domates",
+          "meanings": {
+            "en": "Tomato",
+            "de": "Tomate",
+            "fr": "Tomate",
+            "ru": "Помидор"
+          }
+        },
+        {
+          "learningWord": "بطاطا",
+          "nativeWord": "Patates",
+          "meanings": {
+            "en": "Potato",
+            "de": "Kartoffel",
+            "fr": "Pomme de terre",
+            "ru": "Картофель"
+          }
+        },
+        {
+          "learningWord": "سكر",
+          "nativeWord": "Şeker",
+          "meanings": {
+            "en": "Sugar",
+            "de": "Zucker",
+            "fr": "Sucre",
+            "ru": "Сахар"
+          }
+        },
+        {
+          "learningWord": "ملح",
+          "nativeWord": "Tuz",
+          "meanings": {
+            "en": "Salt",
+            "de": "Salz",
+            "fr": "Sel",
+            "ru": "Соль"
+          }
+        },
+        {
+          "learningWord": "قهوة",
+          "nativeWord": "Kahve",
+          "meanings": {
+            "en": "Coffee",
+            "de": "Kaffee",
+            "fr": "Café",
+            "ru": "Кофе"
+          }
+        },
+        {
+          "learningWord": "شاي",
+          "nativeWord": "Çay",
+          "meanings": {
+            "en": "Tea",
+            "de": "Tee",
+            "fr": "Thé",
+            "ru": "Чай"
+          }
+        },
+        {
+          "learningWord": "عصير",
+          "nativeWord": "Meyve Suyu",
+          "meanings": {
+            "en": "Juice",
+            "de": "Saft",
+            "fr": "Jus",
+            "ru": "Сок"
+          }
+        },
+        {
+          "learningWord": "نبيذ",
+          "nativeWord": "Şarap",
+          "meanings": {
+            "en": "Wine",
+            "de": "Wein",
+            "fr": "Vin",
+            "ru": "Вино"
+          }
+        },
+        {
+          "learningWord": "بيرة",
+          "nativeWord": "Bira",
+          "meanings": {
+            "en": "Beer",
+            "de": "Bier",
+            "fr": "Bière",
+            "ru": "Пиво"
+          }
+        },
+        {
+          "learningWord": "حساء",
+          "nativeWord": "Çorba",
+          "meanings": {
+            "en": "Soup",
+            "de": "Suppe",
+            "fr": "Soupe",
+            "ru": "Суп"
+          }
+        },
+        {
+          "learningWord": "سلطة",
+          "nativeWord": "Salata",
+          "meanings": {
+            "en": "Salad",
+            "de": "Salat",
+            "fr": "Salade",
+            "ru": "Салат"
+          }
+        },
+        {
+          "learningWord": "حلوى",
+          "nativeWord": "Tatlı",
+          "meanings": {
+            "en": "Dessert",
+            "de": "Nachtisch",
+            "fr": "Dessert",
+            "ru": "Десерт"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hayvanlar",
+      "words": [
+        {
+          "learningWord": "كلب",
+          "nativeWord": "Köpek",
+          "meanings": {
+            "en": "Dog",
+            "de": "Hund",
+            "fr": "Chien",
+            "ru": "Собака"
+          }
+        },
+        {
+          "learningWord": "قطة",
+          "nativeWord": "Kedi",
+          "meanings": {
+            "en": "Cat",
+            "de": "Katze",
+            "fr": "Chat",
+            "ru": "Кошка"
+          }
+        },
+        {
+          "learningWord": "طائر",
+          "nativeWord": "Kuş",
+          "meanings": {
+            "en": "Bird",
+            "de": "Vogel",
+            "fr": "Oiseau",
+            "ru": "Птица"
+          }
+        },
+        {
+          "learningWord": "سمكة",
+          "nativeWord": "Balık (canlı)",
+          "meanings": {
+            "en": "Fish",
+            "de": "Fisch",
+            "fr": "Poisson",
+            "ru": "Рыба"
+          }
+        },
+        {
+          "learningWord": "حصان",
+          "nativeWord": "At",
+          "meanings": {
+            "en": "Horse",
+            "de": "Pferd",
+            "fr": "Cheval",
+            "ru": "Лошадь"
+          }
+        },
+        {
+          "learningWord": "بقرة",
+          "nativeWord": "İnek",
+          "meanings": {
+            "en": "Cow",
+            "de": "Kuh",
+            "fr": "Vache",
+            "ru": "Корова"
+          }
+        },
+        {
+          "learningWord": "خروف",
+          "nativeWord": "Koyun",
+          "meanings": {
+            "en": "Sheep",
+            "de": "Schaf",
+            "fr": "Mouton",
+            "ru": "Овца"
+          }
+        },
+        {
+          "learningWord": "أرنب",
+          "nativeWord": "Tavşan",
+          "meanings": {
+            "en": "Rabbit",
+            "de": "Kaninchen",
+            "fr": "Lapin",
+            "ru": "Кролик"
+          }
+        },
+        {
+          "learningWord": "أسد",
+          "nativeWord": "Aslan",
+          "meanings": {
+            "en": "Lion",
+            "de": "Löwe",
+            "fr": "Lion",
+            "ru": "Лев"
+          }
+        },
+        {
+          "learningWord": "نمر",
+          "nativeWord": "Kaplan",
+          "meanings": {
+            "en": "Tiger",
+            "de": "Tiger",
+            "fr": "Tigre",
+            "ru": "Тигр"
+          }
+        },
+        {
+          "learningWord": "فيل",
+          "nativeWord": "Fil",
+          "meanings": {
+            "en": "Elephant",
+            "de": "Elefant",
+            "fr": "Éléphant",
+            "ru": "Слон"
+          }
+        },
+        {
+          "learningWord": "دب",
+          "nativeWord": "Ayı",
+          "meanings": {
+            "en": "Bear",
+            "de": "Bär",
+            "fr": "Ours",
+            "ru": "Медведь"
+          }
+        },
+        {
+          "learningWord": "ذئب",
+          "nativeWord": "Kurt",
+          "meanings": {
+            "en": "Wolf",
+            "de": "Wolf",
+            "fr": "Loup",
+            "ru": "Волк"
+          }
+        },
+        {
+          "learningWord": "ثعلب",
+          "nativeWord": "Tilki",
+          "meanings": {
+            "en": "Fox",
+            "de": "Fuchs",
+            "fr": "Renard",
+            "ru": "Лиса"
+          }
+        },
+        {
+          "learningWord": "قرد",
+          "nativeWord": "Maymun",
+          "meanings": {
+            "en": "Monkey",
+            "de": "Affe",
+            "fr": "Singe",
+            "ru": "Обезьяна"
+          }
+        },
+        {
+          "learningWord": "فأر",
+          "nativeWord": "Fare",
+          "meanings": {
+            "en": "Mouse",
+            "de": "Maus",
+            "fr": "Souris",
+            "ru": "Мышь"
+          }
+        },
+        {
+          "learningWord": "ثعبان",
+          "nativeWord": "Yılan",
+          "meanings": {
+            "en": "Snake",
+            "de": "Schlange",
+            "fr": "Serpent",
+            "ru": "Змея"
+          }
+        },
+        {
+          "learningWord": "فراشة",
+          "nativeWord": "Kelebek",
+          "meanings": {
+            "en": "Butterfly",
+            "de": "Schmetterling",
+            "fr": "Papillon",
+            "ru": "Бабочка"
+          }
+        },
+        {
+          "learningWord": "نحلة",
+          "nativeWord": "Arı",
+          "meanings": {
+            "en": "Bee",
+            "de": "Biene",
+            "fr": "Abeille",
+            "ru": "Пчела"
+          }
+        },
+        {
+          "learningWord": "عنكبوت",
+          "nativeWord": "Örümcek",
+          "meanings": {
+            "en": "Spider",
+            "de": "Spinne",
+            "fr": "Araignée",
+            "ru": "Паук"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Temel Fiiller",
+      "words": [
+        {
+          "learningWord": "يكون",
+          "nativeWord": "Olmak",
+          "meanings": {
+            "en": "To be",
+            "de": "Sein",
+            "fr": "Être",
+            "ru": "Быть"
+          }
+        },
+        {
+          "learningWord": "يملك",
+          "nativeWord": "Sahip Olmak",
+          "meanings": {
+            "en": "To have",
+            "de": "Haben",
+            "fr": "Avoir",
+            "ru": "Иметь"
+          }
+        },
+        {
+          "learningWord": "يفعل",
+          "nativeWord": "Yapmak",
+          "meanings": {
+            "en": "To do",
+            "de": "Machen",
+            "fr": "Faire",
+            "ru": "Делать"
+          }
+        },
+        {
+          "learningWord": "يذهب",
+          "nativeWord": "Gitmek",
+          "meanings": {
+            "en": "To go",
+            "de": "Gehen",
+            "fr": "Aller",
+            "ru": "Идти"
+          }
+        },
+        {
+          "learningWord": "يأتي",
+          "nativeWord": "Gelmek",
+          "meanings": {
+            "en": "To come",
+            "de": "Kommen",
+            "fr": "Venir",
+            "ru": "Приходить"
+          }
+        },
+        {
+          "learningWord": "يرى",
+          "nativeWord": "Görmek",
+          "meanings": {
+            "en": "To see",
+            "de": "Sehen",
+            "fr": "Voir",
+            "ru": "Видеть"
+          }
+        },
+        {
+          "learningWord": "يعرف",
+          "nativeWord": "Bilmek",
+          "meanings": {
+            "en": "To know",
+            "de": "Wissen",
+            "fr": "Savoir",
+            "ru": "Знать"
+          }
+        },
+        {
+          "learningWord": "يريد",
+          "nativeWord": "İstemek",
+          "meanings": {
+            "en": "To want",
+            "de": "Wollen",
+            "fr": "Vouloir",
+            "ru": "Хотеть"
+          }
+        },
+        {
+          "learningWord": "يأكل",
+          "nativeWord": "Yemek",
+          "meanings": {
+            "en": "To eat",
+            "de": "Essen",
+            "fr": "Manger",
+            "ru": "Есть"
+          }
+        },
+        {
+          "learningWord": "يشرب",
+          "nativeWord": "İçmek",
+          "meanings": {
+            "en": "To drink",
+            "de": "Trinken",
+            "fr": "Boire",
+            "ru": "Пить"
+          }
+        },
+        {
+          "learningWord": "يتكلم",
+          "nativeWord": "Konuşmak",
+          "meanings": {
+            "en": "To speak",
+            "de": "Sprechen",
+            "fr": "Parler",
+            "ru": "Говорить"
+          }
+        },
+        {
+          "learningWord": "يفهم",
+          "nativeWord": "Anlamak",
+          "meanings": {
+            "en": "To understand",
+            "de": "Verstehen",
+            "fr": "Comprendre",
+            "ru": "Понимать"
+          }
+        },
+        {
+          "learningWord": "يقرأ",
+          "nativeWord": "Okumak",
+          "meanings": {
+            "en": "To read",
+            "de": "Lesen",
+            "fr": "Lire",
+            "ru": "Читать"
+          }
+        },
+        {
+          "learningWord": "يكتب",
+          "nativeWord": "Yazmak",
+          "meanings": {
+            "en": "To write",
+            "de": "Schreiben",
+            "fr": "Écrire",
+            "ru": "Писать"
+          }
+        },
+        {
+          "learningWord": "يعمل",
+          "nativeWord": "Çalışmak",
+          "meanings": {
+            "en": "To work",
+            "de": "Arbeiten",
+            "fr": "Travailler",
+            "ru": "Работать"
+          }
+        },
+        {
+          "learningWord": "يلعب",
+          "nativeWord": "Oynamak",
+          "meanings": {
+            "en": "To play",
+            "de": "Spielen",
+            "fr": "Jouer",
+            "ru": "Играть"
+          }
+        },
+        {
+          "learningWord": "ينام",
+          "nativeWord": "Uyumak",
+          "meanings": {
+            "en": "To sleep",
+            "de": "Schlafen",
+            "fr": "Dormir",
+            "ru": "Спать"
+          }
+        },
+        {
+          "learningWord": "يستيقظ",
+          "nativeWord": "Uyanmak",
+          "meanings": {
+            "en": "To wake up",
+            "de": "Aufwachen",
+            "fr": "Se réveiller",
+            "ru": "Просыпаться"
+          }
+        },
+        {
+          "learningWord": "يحب",
+          "nativeWord": "Sevmek",
+          "meanings": {
+            "en": "To love",
+            "de": "Lieben",
+            "fr": "Aimer",
+            "ru": "Любить"
+          }
+        },
+        {
+          "learningWord": "يفكر",
+          "nativeWord": "Düşünmek",
+          "meanings": {
+            "en": "To think",
+            "de": "Denken",
+            "fr": "Penser",
+            "ru": "Думать"
+          }
+        },
+        {
+          "learningWord": "يساعد",
+          "nativeWord": "Yardım Etmek",
+          "meanings": {
+            "en": "To help",
+            "de": "Helfen",
+            "fr": "Aider",
+            "ru": "Помогать"
+          }
+        },
+        {
+          "learningWord": "يعطي",
+          "nativeWord": "Vermek",
+          "meanings": {
+            "en": "To give",
+            "de": "Geben",
+            "fr": "Donner",
+            "ru": "Давать"
+          }
+        },
+        {
+          "learningWord": "يأخذ",
+          "nativeWord": "Almak",
+          "meanings": {
+            "en": "To take",
+            "de": "Nehmen",
+            "fr": "Prendre",
+            "ru": "Брать"
+          }
+        },
+        {
+          "learningWord": "يجد",
+          "nativeWord": "Bulmak",
+          "meanings": {
+            "en": "To find",
+            "de": "Finden",
+            "fr": "Trouver",
+            "ru": "Находить"
+          }
+        },
+        {
+          "learningWord": "يبحث",
+          "nativeWord": "Aramak",
+          "meanings": {
+            "en": "To search",
+            "de": "Suchen",
+            "fr": "Chercher",
+            "ru": "Искать"
+          }
+        },
+        {
+          "learningWord": "يجري",
+          "nativeWord": "Koşmak",
+          "meanings": {
+            "en": "To run",
+            "de": "Laufen",
+            "fr": "Courir",
+            "ru": "Бежать"
+          }
+        },
+        {
+          "learningWord": "يمشي",
+          "nativeWord": "Yürümek",
+          "meanings": {
+            "en": "To walk",
+            "de": "Laufen",
+            "fr": "Marcher",
+            "ru": "Ходить"
+          }
+        },
+        {
+          "learningWord": "يفتح",
+          "nativeWord": "Açmak",
+          "meanings": {
+            "en": "To open",
+            "de": "Öffnen",
+            "fr": "Ouvrir",
+            "ru": "Открывать"
+          }
+        },
+        {
+          "learningWord": "يغلق",
+          "nativeWord": "Kapatmak",
+          "meanings": {
+            "en": "To close",
+            "de": "Schließen",
+            "fr": "Fermer",
+            "ru": "Закрывать"
+          }
+        },
+        {
+          "learningWord": "ينتظر",
+          "nativeWord": "Beklemek",
+          "meanings": {
+            "en": "To wait",
+            "de": "Warten",
+            "fr": "Attendre",
+            "ru": "Ждать"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Temel Sıfatlar",
+      "words": [
+        {
+          "learningWord": "كبير",
+          "nativeWord": "Büyük",
+          "meanings": {
+            "en": "Big",
+            "de": "Groß",
+            "fr": "Grand",
+            "ru": "Большой"
+          }
+        },
+        {
+          "learningWord": "صغير",
+          "nativeWord": "Küçük",
+          "meanings": {
+            "en": "Small",
+            "de": "Klein",
+            "fr": "Petit",
+            "ru": "Маленький"
+          }
+        },
+        {
+          "learningWord": "جيد",
+          "nativeWord": "İyi",
+          "meanings": {
+            "en": "Good",
+            "de": "Gut",
+            "fr": "Bon",
+            "ru": "Хороший"
+          }
+        },
+        {
+          "learningWord": "سيء",
+          "nativeWord": "Kötü",
+          "meanings": {
+            "en": "Bad",
+            "de": "Schlecht",
+            "fr": "Mauvais",
+            "ru": "Плохой"
+          }
+        },
+        {
+          "learningWord": "ساخن",
+          "nativeWord": "Sıcak",
+          "meanings": {
+            "en": "Hot",
+            "de": "Heiß",
+            "fr": "Chaud",
+            "ru": "Горячий"
+          }
+        },
+        {
+          "learningWord": "بارد",
+          "nativeWord": "Soğuk",
+          "meanings": {
+            "en": "Cold",
+            "de": "Kalt",
+            "fr": "Froid",
+            "ru": "Холодный"
+          }
+        },
+        {
+          "learningWord": "جديد",
+          "nativeWord": "Yeni",
+          "meanings": {
+            "en": "New",
+            "de": "Neu",
+            "fr": "Nouveau",
+            "ru": "Новый"
+          }
+        },
+        {
+          "learningWord": "قديم",
+          "nativeWord": "Eski",
+          "meanings": {
+            "en": "Old",
+            "de": "Alt",
+            "fr": "Vieux",
+            "ru": "Старый"
+          }
+        },
+        {
+          "learningWord": "سعيد",
+          "nativeWord": "Mutlu",
+          "meanings": {
+            "en": "Happy",
+            "de": "Glücklich",
+            "fr": "Heureux",
+            "ru": "Счастливый"
+          }
+        },
+        {
+          "learningWord": "حزين",
+          "nativeWord": "Üzgün",
+          "meanings": {
+            "en": "Sad",
+            "de": "Traurig",
+            "fr": "Triste",
+            "ru": "Грустный"
+          }
+        },
+        {
+          "learningWord": "سريع",
+          "nativeWord": "Hızlı",
+          "meanings": {
+            "en": "Fast",
+            "de": "Schnell",
+            "fr": "Rapide",
+            "ru": "Быстрый"
+          }
+        },
+        {
+          "learningWord": "بطيء",
+          "nativeWord": "Yavaş",
+          "meanings": {
+            "en": "Slow",
+            "de": "Langsam",
+            "fr": "Lent",
+            "ru": "Медленный"
+          }
+        },
+        {
+          "learningWord": "جميل",
+          "nativeWord": "Güzel",
+          "meanings": {
+            "en": "Beautiful",
+            "de": "Schön",
+            "fr": "Beau",
+            "ru": "Красивый"
+          }
+        },
+        {
+          "learningWord": "طويل",
+          "nativeWord": "Uzun",
+          "meanings": {
+            "en": "Long",
+            "de": "Lang",
+            "fr": "Long",
+            "ru": "Длинный"
+          }
+        },
+        {
+          "learningWord": "قصير",
+          "nativeWord": "Kısa",
+          "meanings": {
+            "en": "Short",
+            "de": "Kurz",
+            "fr": "Court",
+            "ru": "Короткий"
+          }
+        },
+        {
+          "learningWord": "سهل",
+          "nativeWord": "Kolay",
+          "meanings": {
+            "en": "Easy",
+            "de": "Einfach",
+            "fr": "Facile",
+            "ru": "Лёгкий"
+          }
+        },
+        {
+          "learningWord": "صعب",
+          "nativeWord": "Zor",
+          "meanings": {
+            "en": "Difficult",
+            "de": "Schwierig",
+            "fr": "Difficile",
+            "ru": "Трудный"
+          }
+        },
+        {
+          "learningWord": "رخيص",
+          "nativeWord": "Ucuz",
+          "meanings": {
+            "en": "Cheap",
+            "de": "Billig",
+            "fr": "Bon marché",
+            "ru": "Дешёвый"
+          }
+        },
+        {
+          "learningWord": "غالي",
+          "nativeWord": "Pahalı",
+          "meanings": {
+            "en": "Expensive",
+            "de": "Teuer",
+            "fr": "Cher",
+            "ru": "Дорогой"
+          }
+        },
+        {
+          "learningWord": "نظيف",
+          "nativeWord": "Temiz",
+          "meanings": {
+            "en": "Clean",
+            "de": "Sauber",
+            "fr": "Propre",
+            "ru": "Чистый"
+          }
+        }
+      ]
+    }
+  ]
+}
